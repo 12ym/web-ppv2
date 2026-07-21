@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patria Paradise Villa — Luxury Coastal Investment · Sekotong, Lombok</title>
+<meta name="description" content="A master-planned luxury villa estate in Sekotong, West Lombok. Coastal living investment from IDR 8.5 Billion. Limited Founders Allocation.">
+
+<!-- GANTI domain di bawah ini (canonical, og:url) dengan domain asli kamu setelah live -->
+<!-- PENTING: og:image & twitter:image di bawah pakai path relatif (images/og-image.jpg) supaya bisa dites lokal.
+     Begitu live, WAJIB diganti jadi URL absolut penuh, misal:
+     https://www.patriaparadisevilla.com/images/og-image.jpg
+     — WhatsApp/Facebook/Instagram tidak bisa baca path relatif untuk thumbnail preview. -->
+<link rel="canonical" href="https://www.patriaparadisevilla.com/">
+<meta property="og:title" content="Patria Paradise Villa — Luxury Coastal Investment">
+<meta property="og:description" content="A master-planned luxury villa estate in Sekotong, West Lombok. Coastal living investment from IDR 8.5 Billion. Limited Founders Allocation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.patriaparadisevilla.com/">
+<meta property="og:image" content="images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Patria Paradise Villa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Patria Paradise Villa — Luxury Coastal Investment">
+<meta name="twitter:description" content="A master-planned luxury villa estate in Sekotong, West Lombok. Coastal living investment from IDR 8.5 Billion.">
+<meta name="twitter:image" content="images/og-image.jpg">
+<meta name="theme-color" content="#041930">
+<link rel="icon" type="image/png" href="images/favicon.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Residence",
+  "name": "Patria Paradise Villa",
+  "description": "A master-planned luxury villa estate in Sekotong, West Lombok. Coastal living investment from IDR 8.5 Billion.",
+  "url": "https://www.patriaparadisevilla.com/",
+  "image": [
+    "images/hero-1.jpg",
+    "images/hero-2.jpg",
+    "images/villa-1.jpg",
+    "images/villa-2.jpg",
+    "images/villa-3.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Sekotong, West Lombok",
+    "addressRegion": "Nusa Tenggara Barat",
+    "addressCountry": "ID"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -8.7647,
+    "longitude": 116.0405
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "IDR",
+    "lowPrice": 8500000000,
+    "offerCount": 3
+  }
+}
+</script>
+<!-- Catatan: latitude/longitude di atas perkiraan area Sekotong — sesuaikan dengan titik lokasi persis kalau sudah ada -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:ital,wght@0,200;0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie.min.js" defer></script>
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+<div id="prog"><div id="prog-f"></div></div>
+
+<div id="loader" aria-hidden="true">
+  <img src="images/logo.png" alt="" class="ld-icon">
+  <div class="ld-word">Patria Paradise Villa</div>
+  <div class="ld-sub">Sekotong · Lombok · Indonesia</div>
+  <div class="ld-bar"></div>
+</div>
+
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <a href="#" class="nav-logo" id="nLogo">
+    <img src="images/logo.png" alt="Patria Paradise Villa" class="nav-logo-icon">
+    <span class="nav-logo-text">
+      <span class="nav-logo-title">Patria Paradise Villa</span>
+        <small>By Patria Bumi Artha</small>
+<!--      <small data-i18n="nav.by">By Patria Bumi Artha</small> -->
+    </span>
+  </a>
+  <div class="nav-r">
+    <ul class="nav-links">
+      <li><a data-i18n="nav.home" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Home</a></li>
+      <li><a data-i18n="nav.villas" href="#villas" onclick="return scrollToSection(event,'villas')">Villa Types</a></li>
+      <li><a data-i18n="nav.gallery" href="#gallery" onclick="return scrollToSection(event,'gallery')">Gallery</a></li>
+      <li><a data-i18n="nav.about" href="#about" onclick="return scrollToSection(event,'about')">About Us</a></li>
+    </ul>
+    <a data-i18n="nav.bestDeals" href="#contact" class="nav-enq" id="nEnq" onclick="gotoContact(event)">Best Deals</a>
+    <div class="lang-switch">
+      <button class="lang-btn on" data-lang="en" onclick="applyLanguage('en')">EN</button>
+      <button class="lang-btn" data-lang="id" onclick="applyLanguage('id')">ID</button>
+    </div>
+    <button class="mbtn" id="mBtn" aria-label="Toggle navigation" aria-expanded="false">
+      <div class="bgr" id="bgr"><span></span><span></span><span></span></div>
+      <span id="mLbl">Menu</span>
+    </button>
+  </div>
+</nav>
+
+<div id="fmenu" role="dialog" aria-label="Site navigation" aria-modal="true">
+  <div class="fm-inner">
+    <ul class="fm-links">
+      <li><a data-i18n="fm.home" href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});closeFM();return false">Home <span class="fm-num">01</span></a></li>
+      <li><a data-i18n="fm.villas" href="#" onclick="scrollToSection(event,'villas');closeFM()">Villa Types <span class="fm-num">02</span></a></li>
+      <li><a data-i18n="fm.facilities" href="#" onclick="scrollToSection(event,'facilities');closeFM()">Facilities <span class="fm-num">03</span></a></li>
+      <li><a data-i18n="fm.gallery" href="#" onclick="scrollToSection(event,'gallery');closeFM()">Gallery <span class="fm-num">04</span></a></li>
+      <li><a data-i18n="fm.about" href="#" onclick="scrollToSection(event,'about');closeFM()">About Us <span class="fm-num">05</span></a></li>
+      <li><a data-i18n="fm.founders" href="#" onclick="scrollToSection(event,'founders');closeFM()">Founders Allocation <span class="fm-num">06</span></a></li>
+      <li><a data-i18n="fm.bestDeals" href="#" onclick="gotoContact(event);closeFM()">Best Deals <span class="fm-num">07</span></a></li>
+    </ul>
+    <div class="fm-aside">
+      <div>
+        <div data-i18n="fm.locationLbl" class="fm-lbl">Location</div>
+        <div data-i18n="fm.locationVal" class="fm-loc">Sekotong, West Lombok<br>Nusa Tenggara Barat<br>Indonesia</div>
+      </div>
+      <div>
+        <div data-i18n="fm.foundersLbl" class="fm-lbl">Founders Allocation</div>
+        <a data-i18n="fm.requestBrief" href="#" class="fm-cta" onclick="gotoContact(event);closeFM()">Request Investment Brief</a>
+      </div>
+      <div class="lang-switch lang-switch-mobile">
+        <button class="lang-btn on" data-lang="en" onclick="applyLanguage('en')">EN</button>
+        <button class="lang-btn" data-lang="id" onclick="applyLanguage('id')">ID</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ HERO SLIDESHOW ══ -->
+<section id="hero" aria-label="Hero slideshow — Patria Paradise Villa">
+  
+  <div class="s1 slide active" role="img" aria-label="Coastal Luxury · Sekotong Bay">
+    <div class="slide-bg"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-top"></div>
+    <div class="slide-scene"><svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <path d="M0 478 Q240 460 480 472 Q720 484 960 465 Q1200 446 1440 462" fill="none" stroke="rgba(196,163,107,.09)" stroke-width="1"/>
+      <path d="M0 498 Q220 482 440 494 Q660 506 880 488 Q1100 470 1320 484 Q1380 488 1440 482" fill="none" stroke="rgba(196,163,107,.05)" stroke-width="1"/>
+      <line x1="72" y1="180" x2="72" y2="700" stroke="rgba(196,163,107,.07)" stroke-width="1"/>
+      <line x1="1368" y1="180" x2="1368" y2="700" stroke="rgba(196,163,107,.05)" stroke-width="1"/>
+      <ellipse cx="720" cy="468" rx="380" ry="18" fill="rgba(196,163,107,.04)"/>
+      <path d="M860 468 Q920 440 980 444 Q1040 448 1090 462 Q1060 466 1040 460 Q980 448 920 445 Q860 472 860 468Z" fill="rgba(2,15,28,.65)"/>
+      <path d="M180 474 Q240 455 288 458 Q336 461 370 470 Q350 474 330 468 Q284 462 240 460 Q180 478 180 474Z" fill="rgba(2,15,28,.55)"/>
+      <circle cx="110" cy="130" r="1.2" fill="rgba(255,255,255,.45)"/><circle cx="340" cy="85" r="1" fill="rgba(255,255,255,.35)"/>
+      <circle cx="580" cy="115" r="1.2" fill="rgba(255,255,255,.4)"/><circle cx="820" cy="75" r="1" fill="rgba(255,255,255,.3)"/>
+      <circle cx="1100" cy="105" r="1" fill="rgba(255,255,255,.35)"/><circle cx="1290" cy="145" r="1.2" fill="rgba(255,255,255,.4)"/>
+      <circle cx="960" cy="55" r="1" fill="rgba(255,255,255,.3)"/><circle cx="200" cy="195" r=".8" fill="rgba(255,255,255,.25)"/>
+      <circle cx="460" cy="50" r="1" fill="rgba(255,255,255,.3)"/><circle cx="700" cy="90" r=".8" fill="rgba(255,255,255,.25)"/>
+    </svg></div>
+  </div>
+  <div class="s2 slide" role="img" aria-label="Golden Hour · Hillside Estate">
+    <div class="slide-bg"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-top"></div>
+    <div class="slide-scene"><svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <ellipse cx="720" cy="480" rx="320" ry="180" fill="rgba(196,163,107,.07)"/>
+      <ellipse cx="720" cy="480" rx="160" ry="70" fill="rgba(196,163,107,.09)"/>
+      <path d="M0 900 L0 600 Q120 500 240 525 Q360 550 480 480 Q600 410 720 435 Q840 460 960 420 Q1080 380 1200 440 Q1320 500 1440 465 L1440 900Z" fill="rgba(1,10,18,.78)"/>
+      <path d="M0 900 L0 670 Q240 600 480 620 Q720 640 960 600 Q1200 560 1440 590 L1440 900Z" fill="rgba(1,8,15,.55)"/>
+      <path d="M0 476 Q360 458 720 470 Q1080 482 1440 466" fill="none" stroke="rgba(196,163,107,.1)" stroke-width="1"/>
+      <circle cx="80" cy="110" r="1.2" fill="rgba(255,255,255,.4)"/><circle cx="400" cy="75" r="1" fill="rgba(255,255,255,.3)"/>
+      <circle cx="700" cy="95" r="1" fill="rgba(255,255,255,.35)"/><circle cx="1100" cy="85" r="1.2" fill="rgba(255,255,255,.3)"/>
+      <circle cx="1350" cy="125" r="1" fill="rgba(255,255,255,.4)"/>
+      <path d="M0 456 Q480 444 720 450 Q960 456 1440 448" fill="none" stroke="rgba(196,163,107,.05)" stroke-width="1"/>
+    </svg></div>
+  </div>
+  <div class="s3 slide" role="img" aria-label="Moonrise · Founders Estate">
+    <div class="slide-bg"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-top"></div>
+    <div class="slide-scene"><svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <circle cx="360" cy="175" r="22" fill="rgba(255,255,255,.07)"/>
+      <circle cx="356" cy="171" r="14" fill="rgba(255,255,255,.05)"/>
+      <ellipse cx="360" cy="462" rx="130" ry="7" fill="rgba(196,163,107,.04)"/>
+      <line x1="360" y1="198" x2="360" y2="462" stroke="rgba(196,163,107,.03)" stroke-width="80" style="filter:blur(24px)"/>
+      <path d="M0 460 Q240 446 480 458 Q720 470 960 452 Q1200 434 1440 452" fill="none" stroke="rgba(211,194,165,.06)" stroke-width="1"/>
+      <path d="M0 482 Q200 470 400 480 Q600 490 800 474 Q1000 458 1200 472 Q1340 480 1440 470" fill="none" stroke="rgba(211,194,165,.04)" stroke-width="1"/>
+      <path d="M0 502 Q360 490 720 500 Q1080 510 1440 494" fill="none" stroke="rgba(196,163,107,.03)" stroke-width="1"/>
+      <circle cx="900" cy="95" r="1" fill="rgba(255,255,255,.4)"/><circle cx="1200" cy="65" r="1.2" fill="rgba(255,255,255,.35)"/>
+      <circle cx="600" cy="85" r="1" fill="rgba(255,255,255,.3)"/><circle cx="200" cy="105" r="1" fill="rgba(255,255,255,.35)"/>
+      <circle cx="1050" cy="130" r=".8" fill="rgba(255,255,255,.25)"/><circle cx="750" cy="50" r="1" fill="rgba(255,255,255,.3)"/>
+    </svg></div>
+  </div>
+  <div class="s4 slide" role="img" aria-label="Tropical Paradise · Lush Coastline">
+    <div class="slide-bg"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-top"></div>
+    <div class="slide-scene"><svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <path d="M0 900 L0 560 Q100 500 200 530 Q260 550 280 620 Q280 900 0 900Z" fill="rgba(3,18,35,.7)"/>
+      <path d="M1440 900 L1440 540 Q1340 470 1220 510 Q1160 535 1140 600 L1140 900Z" fill="rgba(3,18,35,.65)"/>
+      <line x1="210" y1="520" x2="210" y2="330" stroke="rgba(4,27,51,.8)" stroke-width="8"/>
+      <ellipse cx="210" cy="330" rx="55" ry="32" fill="rgba(4,24,46,.65)" transform="rotate(-12 210 330)"/>
+      <ellipse cx="210" cy="330" rx="50" ry="28" fill="rgba(4,24,46,.5)" transform="rotate(18 210 330)"/>
+      <line x1="1200" y1="540" x2="1210" y2="310" stroke="rgba(4,27,51,.7)" stroke-width="6"/>
+      <ellipse cx="1210" cy="310" rx="45" ry="26" fill="rgba(4,24,46,.6)" transform="rotate(-8 1210 310)"/>
+      <path d="M0 472 Q360 456 720 468 Q1080 480 1440 462" fill="none" stroke="rgba(196,163,107,.08)" stroke-width="1"/>
+      <circle cx="500" cy="80" r="1.2" fill="rgba(255,255,255,.4)"/><circle cx="800" cy="60" r="1" fill="rgba(255,255,255,.35)"/>
+      <circle cx="1100" cy="90" r="1" fill="rgba(255,255,255,.3)"/><circle cx="300" cy="100" r=".8" fill="rgba(255,255,255,.3)"/>
+    </svg></div>
+  </div>
+  <div class="s5 slide" role="img" aria-label="Starlit Coast · Ocean Panorama">
+    <div class="slide-bg"></div>
+    <div class="slide-overlay"></div>
+    <div class="slide-top"></div>
+    <div class="slide-scene"><svg viewBox="0 0 1440 900" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+      <path d="M400 0 Q500 300 600 450 Q700 600 800 900" fill="none" stroke="rgba(255,255,255,.03)" stroke-width="120" style="filter:blur(30px)"/>
+      <path d="M0 480 Q360 465 720 476 Q1080 487 1440 469" fill="none" stroke="rgba(196,163,107,.07)" stroke-width="1"/>
+      <path d="M0 900 L0 640 Q300 560 600 580 Q900 600 1200 560 Q1380 536 1440 550 L1440 900Z" fill="rgba(1,8,15,.8)"/>
+      <!-- Dense stars -->
+      <circle cx="60" cy="40" r="1" fill="rgba(255,255,255,.5)"/><circle cx="140" cy="95" r=".8" fill="rgba(255,255,255,.4)"/>
+      <circle cx="220" cy="30" r="1.2" fill="rgba(255,255,255,.45)"/><circle cx="310" cy="75" r="1" fill="rgba(255,255,255,.35)"/>
+      <circle cx="390" cy="20" r=".8" fill="rgba(255,255,255,.4)"/><circle cx="470" cy="60" r="1" fill="rgba(255,255,255,.3)"/>
+      <circle cx="560" cy="40" r="1.2" fill="rgba(255,255,255,.45)"/><circle cx="640" cy="90" r=".8" fill="rgba(255,255,255,.35)"/>
+      <circle cx="720" cy="25" r="1" fill="rgba(255,255,255,.4)"/><circle cx="800" cy="70" r="1" fill="rgba(255,255,255,.3)"/>
+      <circle cx="880" cy="35" r=".8" fill="rgba(255,255,255,.4)"/><circle cx="960" cy="85" r="1.2" fill="rgba(255,255,255,.45)"/>
+      <circle cx="1040" cy="20" r="1" fill="rgba(255,255,255,.35)"/><circle cx="1120" cy="65" r=".8" fill="rgba(255,255,255,.4)"/>
+      <circle cx="1200" cy="30" r="1" fill="rgba(255,255,255,.3)"/><circle cx="1280" cy="80" r="1.2" fill="rgba(255,255,255,.45)"/>
+      <circle cx="1360" cy="45" r="1" fill="rgba(255,255,255,.35)"/><circle cx="180" cy="170" r=".8" fill="rgba(255,255,255,.3)"/>
+      <circle cx="420" cy="150" r="1" fill="rgba(255,255,255,.35)"/><circle cx="680" cy="180" r=".8" fill="rgba(255,255,255,.3)"/>
+      <circle cx="950" cy="155" r="1" fill="rgba(255,255,255,.35)"/><circle cx="1210" cy="170" r=".8" fill="rgba(255,255,255,.3)"/>
+    </svg></div>
+  </div>
+
+  <div class="slide-horizon" id="slideHorizon" style="top:48%"></div>
+
+  <!-- Badge top-right -->
+  <div class="slide-badge" aria-hidden="true">
+    <div class="slide-badge-inner">
+      <div class="slide-badge-n" id="badgeN">01</div>
+      <div class="slide-badge-lbl">of 05</div>
+    </div>
+  </div>
+
+  <!-- Hero copy -->
+  <div class="hero-content">
+    <p data-i18n="hero.eyebrow" class="hero-eyebrow">Coastal Luxury · Lombok, Indonesia</p>
+    <div class="hero-main">
+      <div>
+        <h1 data-i18n="hero.h1" class="hero-h1">Own the Future<br>of <em>Coastal<br>Living</em></h1>
+        <p data-i18n="hero.note" class="hero-note" style="margin-top:20px;text-align:left">✦ Limited Founders Allocation Available</p>
+      </div>
+      <div class="hero-r">
+        <p data-i18n="hero.sub" class="hero-sub">A curated villa investment experience in Sekotong — thoughtfully positioned within an emerging coastal growth corridor for long-term value and elevated living.</p>
+        <div class="hero-btns">
+          <a data-i18n="hero.ctaBrief" href="#" class="btn-gold" onclick="gotoContact(event)">Request Investment Brief</a>
+          <a data-i18n="hero.ctaExplore" href="#" class="btn-ghost-w" onclick="scrollToSection(event,'villas')">Explore Villas</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Controls bottom-left -->
+  <div class="slide-ctrl" aria-label="Slideshow controls">
+    <div class="sdots" role="group" aria-label="Slide select">
+      <button class="sdot on" onclick="goSlide(0)" aria-label="Slide 1"></button>
+      <button class="sdot" onclick="goSlide(1)" aria-label="Slide 2"></button>
+      <button class="sdot" onclick="goSlide(2)" aria-label="Slide 3"></button>
+      <button class="sdot" onclick="goSlide(3)" aria-label="Slide 4"></button>
+      <button class="sdot" onclick="goSlide(4)" aria-label="Slide 5"></button>
+    </div>
+    <button class="sarr" onclick="moveSlide(-1)" aria-label="Previous">←</button>
+    <button class="sarr" onclick="moveSlide(1)" aria-label="Next">→</button>
+    <span class="sctr" id="sctr" aria-live="polite">01 / 05</span>
+    <button class="slide-pause" id="pauseBtn" onclick="togglePause()" aria-label="Pause slideshow">
+      <span class="pause-icon" id="pauseIcon">❚❚</span>
+      <span id="pauseLbl">Pause</span>
+    </button>
+  </div>
+
+  <!-- Caption bottom-right -->
+  <div class="slide-cap-wrap" aria-live="polite">
+    <span class="slide-cap-title" id="capTitle">Coastal Luxury · Sekotong Bay</span>
+    <span class="slide-cap-sub" id="capSub">West Lombok, Indonesia</span>
+  </div>
+
+  <!-- Progress bar bottom -->
+  <div class="slide-progress" aria-hidden="true">
+    <div class="slide-progress-fill" id="spFill"></div>
+  </div>
+
+  <!-- Scroll cue (Lottie) -->
+  <button class="hero-scrollcue" onclick="scrollToTabs()" aria-label="Scroll to explore">
+    <div id="scrollCueMount" style="width:22px;height:54px"></div>
+  </button>
+</section>
+
+<main id="page-main">
+
+<!-- ══════════ VISION / LEGACY ══════════ -->
+<section class="panel" id="about" aria-label="About Us">
+  <article class="story-wrap">
+    <figure class="story-vis r">
+      <div class="story-vis-bg vision-intro-bg"></div>
+    </figure>
+    <div class="story-text r d1" style="padding:64px 60px">
+      <span data-i18n="about.eyebrow" class="eyebrow">About Patria Paradise Villa</span>
+      <div class="rule g"></div>
+      <h2 data-i18n="about.h2" class="disp sz-48">Crafted by Vision.<br>Built for <em>Legacy</em>.</h2>
+      <p data-i18n="about.quote" class="bodytext" style="font-style:italic;margin:18px 0 24px">"More Than Just a Villa Estate — A Fully Integrated Coastal Lifestyle Destination"</p>
+      <p data-i18n="about.p1" class="bodytext" style="margin-bottom:20px">One of Indonesia's hidden gems in West Lombok, Sekotong. Rapidly emerging as a world class travel destination.</p>
+      <p data-i18n="about.p2" class="bodytext" style="margin-bottom:20px">A strategic location close to Bali which unspoiled natural beauty, rich culture and continuous infrastructure development.</p>
+      <p data-i18n="about.p3" class="bodytext" style="margin-bottom:28px">At Patria Bumi Artha, we believe true value is created through vision, thoughtful planning, and long-term stewardship.</p>
+      <a data-i18n="about.cta" href="#villas" class="btn-gold" onclick="return scrollToSection(event,'villas')">Discover More</a>
+    </div>
+  </article>
+
+  <!-- SEKOTONG LOCATION HIGHLIGHT -->
+  <section class="loc-hl-wrap">
+    <h2 data-i18n="loc.h2" class="disp sz-72 r" style="padding:0 60px">Sekotong, <em>West Lombok.</em></h2>
+    <div class="loc-hl-grid">
+      <div class="loc-hl-col r d1">
+        <div class="loc-hl-item">
+          <h3 data-i18n="loc.t1" class="loc-hl-t">Coastal Growth Corridor</h3>
+          <p data-i18n="loc.d1" class="loc-hl-d">Premium access towards Gili Gede Island</p>
+        </div>
+        <div class="loc-hl-item">
+          <h3 data-i18n="loc.t2" class="loc-hl-t">Sunset Hillside Position</h3>
+          <p data-i18n="loc.d2" class="loc-hl-d">Hillside topography affording panoramic sunset ocean views</p>
+        </div>
+        <div class="loc-hl-item">
+          <h3 data-i18n="loc.t3" class="loc-hl-t">Growing Tourism Ecosystem</h3>
+          <p data-i18n="loc.d3" class="loc-hl-d">Proximity to Lombok's expanding international infrastructure</p>
+        </div>
+        <div class="stat-box-row">
+          <div class="stat-box"><span class="stat-box-n">3.46<small>Ha</small></span><span data-i18n="loc.statArea" class="stat-box-lbl">Area</span></div>
+          <div class="stat-box"><span class="stat-box-n">60<small>Units</small></span><span data-i18n="loc.statVilla" class="stat-box-lbl">Villa</span></div>
+          <div class="stat-box"><span class="stat-box-n">5</span><span data-i18n="loc.statDesign" class="stat-box-lbl">Signature Design</span></div>
+          <div class="stat-box"><span class="stat-box-n">41.5<small>%</small></span><span data-i18n="loc.statRoi" class="stat-box-lbl">ROI</span></div>
+        </div>
+      </div>
+      <figure class="loc-hl-vis r d2"><div class="story-vis-bg location-yacht-bg"></div></figure>
+    </div>
+  </section>
+</section>
+
+<!-- ══════════ VILLA TYPES ══════════ -->
+<section class="panel" id="villas" aria-label="Villa Types">
+  <div class="villa-hband" style="padding-bottom:64px">
+    <span data-i18n="villas.eyebrow" class="eyebrow">Villa Types</span>
+    <div class="rule g"></div>
+    <h2 data-i18n="villas.h2" class="disp sz-64"><span class="quote-mark">&ldquo;</span>Different Architectural Expressions,<br><em>One Exceptional Destination.</em></h2>
+  </div>
+
+  <div class="arch-row r">
+    <figure class="arch-vis"><div class="arch-badge">A</div><div class="story-vis-bg villa-arabian-bg"></div></figure>
+    <div class="arch-info">
+      <h3 data-i18n="villas.a.name" class="arch-name">Royal Arabian<br>Villa</h3>
+      <p data-i18n="villas.a.desc" class="arch-desc">Grand facade inspired by contemporary middle eastern luxury with private courtyard, premium details, and majestic ambience.</p>
+      <a href="#" class="btn-gold" data-i18n="common.discoverMore" onclick="gotoContact(event)">Discover More</a>
+    </div>
+  </div>
+
+  <div class="arch-row r reverse">
+    <div class="arch-info">
+      <h3 data-i18n="villas.b.name" class="arch-name">Tropical Sanctuary<br>Villa</h3>
+      <p data-i18n="villas.b.desc" class="arch-desc">Indoor-outdoor living inspired by modern tropical living with tropical landscape, resort atmosphere, and more natural materials.</p>
+      <a href="#" class="btn-gold" data-i18n="common.discoverMore" onclick="gotoContact(event)">Discover More</a>
+    </div>
+    <figure class="arch-vis"><div class="arch-badge">B</div><div class="story-vis-bg villa-tropical-bg"></div></figure>
+  </div>
+
+  <div class="arch-row r">
+    <figure class="arch-vis"><div class="arch-badge">C</div><div class="story-vis-bg villa-japanese-bg"></div></figure>
+    <div class="arch-info">
+      <h3 data-i18n="villas.c.name" class="arch-name">Japanese Zen<br>Villa</h3>
+      <p data-i18n="villas.c.desc" class="arch-desc">Inspired by simplicity and tranquility with zen garden, natural wood, clean lines and wellness atmosphere.</p>
+      <a href="#" class="btn-gold" data-i18n="common.discoverMore" onclick="gotoContact(event)">Discover More</a>
+    </div>
+  </div>
+
+  <div class="arch-row r reverse">
+    <div class="arch-info">
+      <h3 data-i18n="villas.d.name" class="arch-name">Bohemian Coastal<br>Villa</h3>
+      <p data-i18n="villas.d.desc" class="arch-desc">Inspired by artistic coastal lifestyle with warm texture, relaxed luxury, artistic details, and lifestyle focused.</p>
+      <a href="#" class="btn-gold" data-i18n="common.discoverMore" onclick="gotoContact(event)">Discover More</a>
+    </div>
+    <figure class="arch-vis"><div class="arch-badge">D</div><div class="story-vis-bg villa-bohemian-bg"></div></figure>
+  </div>
+
+  <div class="arch-row r">
+    <figure class="arch-vis"><div class="arch-badge">E</div><div class="story-vis-bg villa-scandinavian-bg"></div></figure>
+    <div class="arch-info">
+      <h3 data-i18n="villas.e.name" class="arch-name">Scandinavian Nature<br>Villa</h3>
+      <p data-i18n="villas.e.desc" class="arch-desc">Inspired by minimalist luxury with bright spaces, modern elegance, natural elements, timeless design.</p>
+      <a href="#" class="btn-gold" data-i18n="common.discoverMore" onclick="gotoContact(event)">Discover More</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════ FACILITIES ══════════ -->
+<section class="panel" id="facilities" aria-label="Facilities">
+  <div class="gal-top" style="text-align:center">
+    <h2 data-i18n="fac.h2" class="disp sz-72">Facilities</h2>
+    <div class="rule g" style="margin-left:auto;margin-right:auto"></div>
+  </div>
+  <div class="fac-simple-grid">
+    <figure class="fac-simple-c r"><div class="fac-simple-img fac-wellness2-bg"></div><figcaption><h3 data-i18n="fac.f1.name">Wellness &amp; Spa Center</h3><p data-i18n="fac.desc">Lorem ipsum dolor sit amet, consectetuer adipi-</p></figcaption></figure>
+    <figure class="fac-simple-c r d1"><div class="fac-simple-img fac-fitness2-bg"></div><figcaption><h3 data-i18n="fac.f2.name">Fitness &amp; Gym Studio</h3><p data-i18n="fac.desc">Lorem ipsum dolor sit amet, consectetuer adipi-</p></figcaption></figure>
+    <figure class="fac-simple-c r d2"><div class="fac-simple-img fac-lounge-bg"></div><figcaption><h3 data-i18n="fac.f3.name">Residents Lounge</h3><p data-i18n="fac.desc">Lorem ipsum dolor sit amet, consectetuer adipi-</p></figcaption></figure>
+    <figure class="fac-simple-c r d1"><div class="fac-simple-img fac-garden-bg"></div><figcaption><h3 data-i18n="fac.f4.name">Tropical Garden &amp; Open Spaces</h3><p data-i18n="fac.desc">Lorem ipsum dolor sit amet, consectetuer adipi-</p></figcaption></figure>
+  </div>
+</section>
+
+<!-- ══════════ GALLERY ══════════ -->
+<section class="panel" id="gallery" aria-label="Gallery">
+  <div class="gal-top" style="text-align:center">
+    <h2 data-i18n="gal.h2" class="disp sz-72">Our Gallery</h2>
+    <div class="rule g" style="margin-left:auto;margin-right:auto"></div>
+  </div>
+  <div class="carousel-wrap">
+    <button class="car-arr car-prev" onclick="carouselMove(-1)" aria-label="Previous">←</button>
+    <div class="carousel-track" id="carTrack">
+      <figure class="car-slide"><div class="car-img gallery-1-bg"></div></figure>
+      <figure class="car-slide"><div class="car-img gallery-2-bg"></div></figure>
+      <figure class="car-slide"><div class="car-img gallery-3-bg"></div></figure>
+    </div>
+    <button class="car-arr car-next" onclick="carouselMove(1)" aria-label="Next">→</button>
+  </div>
+  <div style="text-align:center;padding:0 0 64px">
+    <a data-i18n="gal.seeMore" href="#" class="btn-gold">See More</a>
+  </div>
+</section>
+
+<!-- ══════════ FOUNDERS ALLOCATION ══════════ -->
+<section class="panel" id="founders" aria-label="Founders Allocation">
+  <div class="founders-simple">
+    <h2 data-i18n="founders.h2" class="disp sz-80">Founders <em>Allocation</em></h2>
+    <p data-i18n="founders.p" class="bodytext">A limited number of villa opportunities are available during the initial phase of Patria Paradise Villa. Designed for early strategic participants seeking access to one of Lombok's emerging coastal destination.</p>
+    <div class="rule g" style="margin:28px auto"></div>
+    <a data-i18n="founders.cta" href="#" class="btn-gold" onclick="gotoContact(event)">Request Allocation Availability</a>
+  </div>
+</section>
+
+  <section class="form-wrap" id="contact">
+    <div class="form-top">
+      <div class="r">
+        <span data-i18n="contact.eyebrow" class="eyebrow">Private Access</span>
+        <div class="rule g"></div>
+        <h2 data-i18n="contact.h2" class="disp">Begin Your<br><em>Investment Journey</em></h2>
+        <p data-i18n="contact.p" class="bodytext" style="margin-top:18px">Complete the form to receive our confidential investment presentation and schedule a private consultation with our team.</p>
+        <address style="font-style:normal">
+          <div data-i18n="contact.waLbl" class="ci-lbl">WhatsApp</div><div class="ci-val">+62 xxx xxxx xxxx</div>
+          <div data-i18n="contact.emailLbl" class="ci-lbl">Email</div><div class="ci-val">invest@patriaparadisevilla.com</div>
+          <div data-i18n="contact.officeLbl" class="ci-lbl">Office</div><div class="ci-val">Mataram, Lombok, Indonesia</div>
+        </address>
+      </div>
+      <figure class="contact-vis r d1"><div class="contact-img kontak-bg"></div></figure>
+    </div>
+    <div class="form-bottom r d2">
+      <div class="frow">
+        <div class="field"><label data-i18n="contact.firstName" class="fl" for="fname">First Name</label><input id="fname" type="text" class="fi" placeholder="First name"></div>
+        <div class="field"><label data-i18n="contact.lastName" class="fl" for="lname">Last Name</label><input id="lname" type="text" class="fi" placeholder="Last name"></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label data-i18n="contact.email" class="fl" for="femail">Email</label><input id="femail" type="email" class="fi" placeholder="your@email.com"></div>
+        <div class="field"><label data-i18n="contact.whatsapp" class="fl" for="fwa">WhatsApp</label><input id="fwa" type="tel" class="fi" placeholder="+62 xxx xxxx"></div>
+      </div>
+      <div class="frow">
+        <div class="field"><label data-i18n="contact.country" class="fl" for="fcountry">Country of Residence</label>
+          <select id="fcountry" class="fs"><option value="">Select country</option><option>Australia</option><option>Singapore</option><option>United Kingdom</option><option>United States</option><option>United Arab Emirates</option><option>Hong Kong</option><option>Netherlands</option><option>Japan</option><option>China</option><option>Malaysia</option><option>Other</option></select>
+        </div>
+        <div class="field"><label data-i18n="contact.objective" class="fl" for="fobj">Investment Objective</label>
+          <select id="fobj" class="fs"><option value="">Select objective</option><option>Capital Appreciation</option><option>Rental Yield</option><option>Personal Use & Investment</option><option>Portfolio Diversification</option></select>
+        </div>
+      </div>
+      <div class="frow">
+        <div class="field"><label data-i18n="contact.occupation" class="fl" for="focc">Occupation</label><input id="focc" type="text" class="fi" placeholder="Your occupation"></div>
+        <div class="field"><label data-i18n="contact.budget" class="fl" for="fbudget">Budget Range</label>
+          <select id="fbudget" class="fs"><option value="">Select range</option><option>IDR 5.5 – 8.5 Billion</option><option>IDR 8.5 – 12 Billion</option><option>IDR 12 Billion +</option></select>
+        </div>
+      </div>
+      <button data-i18n="contact.submit" class="fsub" id="fsub" onclick="handleForm()">Request Private Access</button>
+      <p data-i18n="contact.fine" class="ffine">Your information is held in strict confidence and will not be shared.</p>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="ft-top">
+    <div>
+      <div class="ft-logo-row"><img src="images/logo.png" alt="" class="ft-logo-icon"><div class="ft-logo">Patria Paradise Villa</div></div>
+      <div class="ft-sub">By Patria Bumi Artha · Sekotong, Lombok</div>
+    <!--  <div data-i18n="footer.sub" class="ft-sub">By Patria Bumi Artha · Sekotong, Lombok</div> -->
+      <p data-i18n="footer.blurb" class="ft-blurb">A master-planned luxury coastal destination designed for long-term value, elevated living, and enduring legacy in West Lombok.</p>
+    </div>
+    <div>
+      <div data-i18n="footer.explore" class="ft-col-h">Explore</div>
+      <ul class="ft-links">
+        <li><a data-i18n="footer.villaTypes" href="#" onclick="scrollToSection(event,'villas')">Villa Types</a></li>
+        <li><a data-i18n="footer.facilities" href="#" onclick="scrollToSection(event,'facilities')">Facilities</a></li>
+        <li><a data-i18n="footer.gallery" href="#" onclick="scrollToSection(event,'gallery')">Gallery</a></li>
+        <li><a data-i18n="footer.about" href="#" onclick="scrollToSection(event,'about')">About Us</a></li>
+      </ul>
+    </div>
+    <div>
+      <div data-i18n="footer.investment" class="ft-col-h">Investment</div>
+      <ul class="ft-links">
+        <li><a data-i18n="footer.investDetail" href="#" onclick="scrollToSection(event,'founders')">Investment Detail</a></li>
+        <li><a data-i18n="footer.requestBrief" href="#" onclick="gotoContact(event)">Request Brief</a></li>
+        <li><a data-i18n="footer.foundersAlloc" href="#" onclick="gotoContact(event)">Founders Allocation</a></li>
+        <li><a data-i18n="footer.privateConsult" href="#" onclick="gotoContact(event)">Private Consultation</a></li>
+      </ul>
+    </div>
+    <div>
+      <div data-i18n="footer.contact" class="ft-col-h">Contact</div>
+      <ul class="ft-links">
+        <li><a data-i18n="footer.waDirect" href="tel:+62">WhatsApp Direct</a></li>
+        <li><a href="mailto:invest@patriaparadisevilla.com">invest@patriaparadisevilla.com</a></li>
+        <li><span data-i18n="footer.address">Mataram, Lombok, Indonesia</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p data-i18n="footer.copy" class="ft-copy">© 2025 Patria Bumi Artha. Investment information is for qualified investors only and does not constitute financial advice.</p>
+    <p class="ft-gold">Sekotong · Lombok · Indonesia</p>
+  </div>
+</footer>
+
+<div id="fi" aria-label="Quick enquiry"><a data-i18n="floatingBtn" href="#" class="fi-btn" onclick="gotoContact(event)"><div class="fi-dot" aria-hidden="true"></div>Private Enquiry</a></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
