@@ -43,7 +43,7 @@ const translations = {
     'loc.statDesign': 'Signature Design',
     'loc.statRoi': 'ROI',
     'villas.eyebrow': 'Villa Types',
-    'villas.h2': '<span class="quote-mark">&ldquo;</span>Different Architectural Expressions,<br><em>One Exceptional Destination.</em>',
+    'villas.h2': '<span class="quote-mark">&ldquo;</span>Different Architectural Expressions,<br><em>One Exceptional Destination.</em><span class="quote-mark">&rdquo;</span>',
     'villas.a.name': 'Royal Arabian<br>Villa',
     'villas.a.desc': 'Grand facade inspired by contemporary middle eastern luxury with private courtyard, premium details, and majestic ambience.',
     'villas.b.name': 'Tropical Sanctuary<br>Villa',
